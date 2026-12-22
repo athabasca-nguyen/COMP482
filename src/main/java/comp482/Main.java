@@ -1,7 +1,5 @@
-package comp482;
-
-public class Main {
+public class BorderTransfer {
     public static void main(String[] args) {
-        System.out.println("COMP482 is ready.");
+        System.out.println("BorderTransfer");
     }
 }
